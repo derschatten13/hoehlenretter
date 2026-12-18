@@ -1,5 +1,7 @@
 # Höhlenretter
 
+[![Bauen und Testen](https://github.com/derschatten13/hoehlenretter/actions/workflows/build.yml/badge.svg)](https://github.com/derschatten13/hoehlenretter/actions/workflows/build.yml)
+
 Ein Plattformspiel für den **ZX Spectrum Next** – eine Hommage an H.E.R.O. (1984), mit eigenem Level-Aufbau und eigener Grafik.
 
 ![Screenshots aus ZEsarUX](preview/ZEsarUX-Test.png)
@@ -48,4 +50,11 @@ Assembliert wird mit einem kleinen eigenen Z80-Assembler in Python (`tools/asm.p
 | `tools/test/` | Testbots (eigener Emulator und ZEsarUX über dessen Fernsteuerung) |
 | `preview/` | Screenshots und Hörprobe aus ZEsarUX |
 
+Bei jedem Hochladen baut und testet GitHub Actions das Spiel automatisch (eigener Emulator); die fertige .nex liegt dort als Download.
+
 Getestet in ZEsarUX und im eigenen Emulator, noch nicht auf einem echten Spectrum Next.
+
+## Hinweis
+
+H.E.R.O. ist eine Marke von Activision. Dieses Projekt ist eine nicht-kommerzielle Hommage mit eigenem Level-Aufbau,
+eigener Grafik, eigener Musik und eigenem Code und steht in keiner Verbindung zu Activision.

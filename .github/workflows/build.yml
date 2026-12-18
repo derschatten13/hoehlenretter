@@ -1,0 +1,26 @@
+name: Bauen und Testen
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python-Pakete
+        run: pip install pillow numpy
+      - name: Bauen
+        run: ./build.sh
+      - name: Testen (eigener Emulator)
+        run: ./test.sh
+      - name: Spiel als Download bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: HOEHLENRETTER
+          path: build/HOEHLENRETTER.nex
