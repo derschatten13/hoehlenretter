@@ -1,0 +1,2 @@
+# GitHub-Sprachanzeige: nur das Spiel zählen, nicht die Python-Hilfsskripte
+*.py linguist-vendored

@@ -1,3 +1,5 @@
+![Höhlenretter](.github/banner.svg)
+
 # Höhlenretter
 
 [![Bauen und Testen](https://github.com/derschatten13/hoehlenretter/actions/workflows/build.yml/badge.svg)](https://github.com/derschatten13/hoehlenretter/actions/workflows/build.yml)
@@ -6,13 +8,15 @@ Ein Plattformspiel für den **ZX Spectrum Next** – eine Hommage an H.E.R.O. (1
 
 ![Screenshots aus ZEsarUX](preview/ZEsarUX-Test.png)
 
-## Spielen
+## Starten
 
 `HOEHLENRETTER.nex` auf die SD-Karte kopieren und im Browser des Next starten – oder im Emulator:
 
 ```
 zesarux --machine TBBlue HOEHLENRETTER.nex
 ```
+
+## Steuerung
 
 **Steuerung:** Q = Jetpack-Schub, O/P = links/rechts, Leertaste = Laser, A = Dynamit (Kempston-Joystick geht auch).
 
@@ -30,14 +34,7 @@ Wer die Laterne trifft oder berührt, löscht das Licht – dann sieht man nur n
 
 Assembliert wird mit einem kleinen eigenen Z80-Assembler in Python (`tools/asm.py`), der auch die .nex-Datei schreibt.
 
-## Bauen und Testen
-
-```
-./build.sh                    # erzeugt HOEHLENRETTER.nex (braucht python3, Pillow, numpy)
-./test.sh                     # Durchspielen, Tod/Neustart, Licht aus – im eigenen Python-Emulator
-./tools/setup_ubuntu.sh       # baut ZEsarUX (einmalig)
-./test.sh --zesarux           # zusätzlich im echten Next-Emulator ZEsarUX
-```
+## Dateien
 
 | Datei | Inhalt |
 |---|---|
@@ -50,11 +47,24 @@ Assembliert wird mit einem kleinen eigenen Z80-Assembler in Python (`tools/asm.p
 | `tools/test/` | Testbots (eigener Emulator und ZEsarUX über dessen Fernsteuerung) |
 | `preview/` | Screenshots und Hörprobe aus ZEsarUX |
 
+## Selbst bauen
+
+```
+./build.sh                    # erzeugt HOEHLENRETTER.nex (braucht python3, Pillow, numpy)
+./test.sh                     # Durchspielen, Tod/Neustart, Licht aus – im eigenen Python-Emulator
+./tools/setup_ubuntu.sh       # baut ZEsarUX (einmalig)
+./test.sh --zesarux           # zusätzlich im echten Next-Emulator ZEsarUX
+```
+
 Bei jedem Hochladen baut und testet GitHub Actions das Spiel automatisch (eigener Emulator); die fertige .nex liegt dort als Download.
+
+## Stand
 
 Getestet in ZEsarUX und im eigenen Emulator, noch nicht auf einem echten Spectrum Next.
 
-## Hinweis
+## Lizenz
+
+MIT-Lizenz, siehe [LICENSE](LICENSE).
 
 H.E.R.O. ist eine Marke von Activision. Dieses Projekt ist eine nicht-kommerzielle Hommage mit eigenem Level-Aufbau,
 eigener Grafik, eigener Musik und eigenem Code und steht in keiner Verbindung zu Activision.
